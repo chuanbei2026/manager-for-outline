@@ -1,0 +1,41 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#12503f"/>
+      <stop offset="0.55" stop-color="#0e3e31"/>
+      <stop offset="1" stop-color="#07211a"/>
+    </linearGradient>
+    <linearGradient id="emerald" x1="212" y1="260" x2="512" y2="812" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4fd3a0"/>
+      <stop offset="1" stop-color="#1b7d5a"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- full-bleed background (system applies the rounded mask) -->
+  <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- faint full ring to keep the "O" silhouette -->
+  <circle cx="512" cy="512" r="300" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="20"/>
+
+  <!-- left: solid emerald half-disc -->
+  <path d="M512,212 A300,300 0 0,0 512,812 Z" fill="url(#emerald)" filter="url(#soft)"/>
+
+  <!-- right: three mixer sliders (management controls) -->
+  <g stroke="#ffffff" stroke-linecap="round">
+    <!-- tracks -->
+    <g stroke-opacity="0.45" stroke-width="14">
+      <line x1="560" y1="420" x2="772" y2="420"/>
+      <line x1="560" y1="512" x2="772" y2="512"/>
+      <line x1="560" y1="604" x2="772" y2="604"/>
+    </g>
+  </g>
+  <!-- knobs -->
+  <g fill="#ffffff">
+    <circle cx="690" cy="420" r="30"/>
+    <circle cx="600" cy="512" r="30"/>
+    <circle cx="726" cy="604" r="30"/>
+  </g>
+</svg>
