@@ -1,13 +1,23 @@
 # Manager for Outline
 
-An iOS app to manage [Outline](https://getoutline.org/) VPN servers from your
-phone. It reimplements the useful half of the official **Outline Manager**
-desktop app: connect to an already-deployed Outline (Shadowbox) server with its
-management key, then create and manage access keys, set data limits, and watch
-usage.
+A native iOS client for managing your own [Outline](https://getoutline.org/) VPN
+servers from your phone. It does the same management tasks as the official
+**Outline Manager** desktop app — connect to a server you deployed with the
+official [getoutline.org/get-started](https://getoutline.org/get-started/#step-1)
+guide using its management key, then create and manage access keys, set data
+limits, and watch usage.
 
-> Unofficial, third-party. Not affiliated with Jigsaw or Google. "Outline" is a
-> trademark of its owner; this app only talks to the open-source management API.
+> **This is just a client — nothing more.** It adds no server, backend, account,
+> sign-in, analytics, or tracking, and no proprietary logic of its own. It only
+> speaks the official, open-source Outline (Shadowbox) management API to a server
+> you already run, and keeps your management key in the iOS Keychain on your
+> device. Everything it does, the official Outline Manager already does; this just
+> puts it on your phone.
+
+> Unofficial, third-party. Not affiliated with, endorsed by, or sponsored by
+> Jigsaw or Google. "Outline" is a trademark of its owner; this app uses the name
+> only to say what it is compatible with, and talks only to the open-source
+> management API.
 
 ## What it does
 
@@ -67,9 +77,11 @@ cd Packages/OutlineManagerCore && swift test
 
 [MIT](LICENSE) © chuanbei2026.
 
-This is an independent, unofficial app and is **not affiliated with, endorsed by,
-or sponsored by Jigsaw or Google**. It is built as a tribute to the open-source
-[Outline](https://github.com/Jigsaw-Code/outline-server) project and speaks to its
-Apache-2.0 management API. "Outline" and related marks belong to their respective
+This app is an **independent reimplementation and contains no source code from the
+official Outline project**: its own original code is released under MIT, while the
+official [Outline](https://github.com/Jigsaw-Code/outline-server) project remains
+under Apache-2.0. It is **not affiliated with, endorsed by, or sponsored by Jigsaw
+or Google**, and is built as a tribute to that open-source project, speaking only
+to its management API. "Outline" and related marks belong to their respective
 owners; this project claims no rights to them and uses the name only to describe
 what it is compatible with.
