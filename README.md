@@ -1,5 +1,13 @@
 # Manager for Outline
 
+> ### ⚠️ Unofficial — community project
+> This is an independent, third-party app. It is **not** the official *Outline
+> Manager*, and is **not affiliated with, endorsed by, or sponsored by the
+> [Outline Foundation](https://getoutline.org/) or Jigsaw**. "Outline" is a
+> trademark of the Outline Foundation; this is an Outline-compatible tool that
+> uses the name only to say what it works with, following the Foundation's
+> [brand guidelines](https://github.com/OutlineFoundation/outline-brand).
+
 A native iOS client for managing your own [Outline](https://getoutline.org/) VPN
 servers from your phone. It does the same management tasks as the official
 **Outline Manager** desktop app — connect to a server you deployed with the
@@ -13,11 +21,6 @@ limits, and watch usage.
 > you already run, and keeps your management key in the iOS Keychain on your
 > device. Everything it does, the official Outline Manager already does; this just
 > puts it on your phone.
-
-> Unofficial, third-party. Not affiliated with, endorsed by, or sponsored by
-> Jigsaw or Google. "Outline" is a trademark of its owner; this app uses the name
-> only to say what it is compatible with, and talks only to the open-source
-> management API.
 
 ## What it does
 
@@ -79,9 +82,11 @@ cd Packages/OutlineManagerCore && swift test
 
 This app is an **independent reimplementation and contains no source code from the
 official Outline project**: its own original code is released under MIT, while the
-official [Outline](https://github.com/Jigsaw-Code/outline-server) project remains
-under Apache-2.0. It is **not affiliated with, endorsed by, or sponsored by Jigsaw
-or Google**, and is built as a tribute to that open-source project, speaking only
-to its management API. "Outline" and related marks belong to their respective
-owners; this project claims no rights to them and uses the name only to describe
-what it is compatible with.
+official **Outline** project — owned and maintained by the
+[Outline Foundation](https://getoutline.org/), licensed Apache-2.0 — is a separate
+work. It is an **unofficial, Outline-compatible** tool, **not affiliated with,
+endorsed by, or sponsored by the Outline Foundation or Jigsaw**, built in
+appreciation of the open-source Outline project and following the Foundation's
+[brand guidelines](https://github.com/OutlineFoundation/outline-brand). "Outline"
+and related marks belong to the Outline Foundation; this project claims no rights
+to them and uses the name only to describe what it is compatible with.
